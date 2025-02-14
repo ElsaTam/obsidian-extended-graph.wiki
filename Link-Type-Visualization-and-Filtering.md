@@ -1,0 +1,46 @@
+The link system allows you to filter and visualize connections between notes based on their link types. Similar to the [tag](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Tags-Visualization-and-Filtering) and [properties](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Properties-Visualization-and-Filtering) systems, you can filter the graph to show only specific types of connections and visualize these types directly through colored links.
+
+# Settings
+
+Several settings are identical to the tag system (see [Tag Visualization and Filtering](#tag-visualization-and-filtering)):
+- Global and Local Mode
+- None Type ID
+- Color Palette
+- Specific Colors
+- Link Type Selection
+
+## Remove Sources/Targets
+
+![links remove source and targets](https://github.com/user-attachments/assets/638cb499-f311-41ac-9e38-be0e1f05ae40)
+
+- When disabling a link type, you can choose to also remove the source or target nodes
+- Can be set independently for Global or Local view
+- Useful for cleaning up the graph when focusing on specific connection types
+
+## Color Links
+
+![color links](https://github.com/user-attachments/assets/7ebe4753-663a-4de7-8e46-ea24cc1ef4bc)
+
+- Toggle to display links in colors corresponding to their types
+- Colors are assigned based on the chosen color palette or specific color settings
+- Helps visualize different types of relationships directly on the graph
+
+## Curved Links
+
+![curved links](https://github.com/user-attachments/assets/547a625c-168c-4852-9ad5-a7d1370c9b18)
+
+- Toggle between straight and curved link representations
+- Can be set independently for Global or Local view
+- Curved links can help distinguish between multiple connections between the same nodes
+
+# Using the Link System
+
+![image](https://github.com/user-attachments/assets/9d307e1f-bf9d-42c2-b173-cc1ffb4fed01)
+
+- Use the legend to toggle specific link types
+- Links of disabled types will be hidden from the graph
+- If "Remove sources" or "Remove targets" is enabled, corresponding nodes may also be hidden
+
+# Compatible with Dataview
+
+Like the property system, link type filtering and visualization are compatible with Dataview plugin properties. Which means that if you write `[friend:: [[Ruth Shaw]]]` in the note `Lewis Hunter`, a link of type `friend` will be created from `Lewis Hunter` to `Ruth Shaw`.
