@@ -1,5 +1,7 @@
 The image feature allows you to show images directly on graph nodes, enhancing visual recognition of your notes. Images can be sourced in multiple ways and support various formats.
 
+![images in graph](https://github.com/user-attachments/assets/6367f738-1fa8-418c-a756-e374fd956155)
+
 # Settings
 
 ## From Properties
