@@ -11,4 +11,4 @@ The folder visualization feature adds visual boxes around nodes that belong to t
 
 # Settings
 
-Please see the [Tags settings](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Tags-Visualization-and-Filtering) as they are very similar.
+Please see the [[Tags]] settings as they are very similar.
