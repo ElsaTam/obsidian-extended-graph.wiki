@@ -12,7 +12,7 @@ Example of how I use the plugin to display different data for my Vampire the Mas
 - The clan of each Kindred
 - The coteries, gangs, and other groups
 - My street network with relevant characters (Kindred or not)
-- The lineage of Kindreds
+- The lineage of Kindreds. I pinned the note of my character to always have it centered.
 
 ![States](https://github.com/ElsaTam/obsidian-extended-graph/blob/master/doc/images/vampire-states.webp)
 
