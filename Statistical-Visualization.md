@@ -1,6 +1,8 @@
 The Extended Graph plugin can visualize various statistical metrics by adjusting node sizes and colors based on vault analytics. This feature helps identify patterns and important elements in your vault's structure.
 
 ![Nodes Statistical Visualization](https://github.com/user-attachments/assets/b58d8af3-3cef-43a0-8832-3147f888bcd8)
+![Links Statistical Visualization](https://github.com/user-attachments/assets/98d99d3e-e48f-490e-bab0-cb4d544e5fd1)
+
 
 # Node Statistics
 
