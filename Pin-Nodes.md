@@ -7,6 +7,3 @@ The pin feature allows you to fix file nodes at specific positions in your graph
 - Pinned nodes remain in place when the graph is rearranged
 - Only works with file nodes (not applicable to tags or unresolved links)
 - Unpin nodes the same way to allow them to move freely again
-
-## Note
-The pin feature helps maintain specific graph layouts by anchoring key nodes in place while allowing other nodes to adjust their positions around them.
