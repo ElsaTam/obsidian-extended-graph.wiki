@@ -1,8 +1,8 @@
-The link system allows you to filter and visualize connections between notes based on their link types. Similar to the [[Tags|tag]] and [properties](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Properties) systems, you can filter the graph to show only specific types of connections and visualize these types directly through colored links.
+The link system allows you to filter and visualize connections between notes based on their link types. Similar to the [[Tags]] and [[Properties]] systems, you can filter the graph to show only specific types of connections and visualize these types directly through colored links.
 
 # Settings
 
-Several settings are identical to the tag system (see [Tags](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Tags)):
+Several settings are identical to the tag system (see [[Tags]]):
 - Global and Local Mode
 - None Type ID
 - Color Palette
