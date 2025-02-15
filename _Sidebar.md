@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Getting Started]]
 - [[Graph States]]
 - Filtering
   - [[Link Types]]
