@@ -2,7 +2,7 @@ The properties system allows you to filter and visualize nodes based on their pr
 
 # Settings
 
-The settings are the same as for the [Tags feature](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Tags-Visualization-and-Filtering), please see the details there.
+The settings are the same as for the [Tags feature](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Tags), please see the details there.
 
 # Compatible with Dataview
 
