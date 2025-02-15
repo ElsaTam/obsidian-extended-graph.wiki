@@ -6,6 +6,12 @@
 
 ![Analytics](https://github.com/user-attachments/assets/684ffe06-4b7f-4735-9bc6-4ac33666ab3d)
 
+# Filtering
+
+A small graph to showcase the filtering features (by tags and links)
+
+![Filtering](https://raw.githubusercontent.com/ElsaTam/obsidian-extended-graph/refs/heads/master/doc/images/quick-demo-gif.gif)
+
 # States
 
 Example of how I use the plugin to display different data for my Vampire the Masquerade ongoing campaign. I'm switching between states to show:
