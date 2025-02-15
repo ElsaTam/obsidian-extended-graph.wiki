@@ -1,0 +1,18 @@
+# Analytics
+
+- Node size function: Time since last modification
+- Node color function: Closeness centrality
+- Link color function: Jaccard Similarity
+
+![Analytics](https://github.com/user-attachments/assets/684ffe06-4b7f-4735-9bc6-4ac33666ab3d)
+
+# States
+
+Example of how I use the plugin to display different data for my Vampire the Masquerade ongoing campaign. I'm switching between states to show:
+- The clan of each Kindred
+- The coteries, gangs, and other groups
+- My street network with relevant characters (Kindred or not)
+- The lineage of Kindreds
+
+![States](https://github.com/ElsaTam/obsidian-extended-graph/blob/master/doc/images/vampire-states.webp)
+
