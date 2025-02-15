@@ -48,3 +48,8 @@ The tag settings panel includes several key options.
 - Use the legend at the bottom of the graph to toggle specific tags
 - Clicking a tag in the legend toggles visibility of nodes with that tag
 - Notes without any enabled tags are automatically hidden from the graph
+
+If the Legend is hidden, you can show it with the tags button:
+
+![legend button](https://github.com/user-attachments/assets/8b44afaa-b5aa-4f2c-88f1-9b3aabdf6306)
+
