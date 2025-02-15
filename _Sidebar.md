@@ -2,4 +2,4 @@
 - Filtering
   - [[Tags]]
   - [[Properties]]
-  - [[Links]]
+  - [[Link Types]]
