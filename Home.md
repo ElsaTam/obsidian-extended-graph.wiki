@@ -4,7 +4,7 @@ The plugin combines visual customization features with analytical capabilities, 
 
 ---
 
-Start reading the documentation: [[Graph States]]
+[[Getting Started]]
 
 ---
 
