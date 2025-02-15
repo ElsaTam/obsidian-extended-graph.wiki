@@ -1,5 +1,15 @@
 - [[Home]]
+- [[Graph States]]
 - Filtering
-  - [[Tags]]
-  - [[Properties]]
   - [[Link Types]]
+  - [[Properties]]
+  - [[Tags]]
+- Display
+  - [[Focus]]
+  - [[Folders]]
+  - [[Images]]
+  - [[Node Shapes]]
+  - [[Statistical Visualization]]
+- [[Export to SVG]]
+- [[Performances]]
+- [[Pin Nodes]]
