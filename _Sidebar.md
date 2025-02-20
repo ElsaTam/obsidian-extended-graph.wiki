@@ -11,6 +11,7 @@
   - [[Images]]
   - [[Node Shapes]]
   - [[Statistical Visualization]]
+  - [[Other Display Options]]
 - [[Export to SVG]]
 - [[Performances]]
 - [[Pin Nodes]]
