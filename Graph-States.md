@@ -10,9 +10,10 @@ A graph state includes:
 - Pinned node positions
 - Core graph settings (search filter is not saved)
 
-# Important: Manual Saving Required
-
-**Changes to your graph configuration are not automatically saved.** You must explicitly save your changes by clicking the save icon to preserve your current state.
+> [!IMPORTANT]
+> Manual Saving Required!
+>
+> **Changes to your graph configuration are not automatically saved.** You must explicitly save your changes by clicking the save icon to preserve your current state.
 
 # Managing States
 
@@ -42,6 +43,10 @@ First, you must display the state management bar.
 2. Make your modifications
 3. Click the save icon to update the state
 4. Changes will overwrite the previous configuration
+
+## Starting state
+
+By default, when enabling the extended graph view, no state is applied. You can change that in the plugin settings, with the "Starting state" dropdown.
 
 # Notes
 
