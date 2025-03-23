@@ -21,4 +21,4 @@ Shapes can be assigned to nodes based on multiple criteria.
 - Example: `Property:type is celestial` assigns a triangle to notes with the property "type" set to "celestial"
 - Example: `File contains regex Ted` assigns a square to any note with "Ted" in its filename
 
-![example triangle](https://github.com/user-attachments/assets/8de775f9-8223-4a14-8f82-e096da35a1c3)
+![example triangle](https://github.com/user-attachments/assets/d0d66fe4-8347-43b0-846f-866e3dbf763b)
