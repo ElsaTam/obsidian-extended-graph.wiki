@@ -7,6 +7,16 @@ Access the plugin settings to select the features you want to use:
 - [[Images]]: Add images to nodes if a property (e.g., `image`) in the frontmatter contains a link to an image. You can customize the property key.
 - and others
 
+# Save your graph settings
+
+When you will enable the plugin, you will be switched to the default state. By default, this state doesn't contain any saved settings and will be like a fresh new graph. If you want to keep your current graph settings:
+1. Open the graph control panel ![image](https://github.com/user-attachments/assets/c4fe2fdd-6317-48b8-856e-ff1a5ed9cd97)
+2. Expends the Extended Graph "Options" section
+3. Click "Save for default state" ![image](https://github.com/user-attachments/assets/849d64c0-7389-4f44-9084-5a6e134d3f68)
+
+Learn more here: [[Graph States]]
+
+
 # Toggle plugin
 
 Open the graph view. By default, the plugin is disabled for new graphs to prevent performance issues. To activate it:
