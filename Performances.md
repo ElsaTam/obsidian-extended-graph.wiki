@@ -33,3 +33,13 @@ While the default node limit is set conservatively, the plugin has been tested o
 
 3. **Dynamic changes**
    - Consider disabling the Extended Graph in a graph view while you edit your vault notes. Dynamic changes (editing, moving, deleting, etc.) can cause heavy recomputation.
+
+# Example
+
+My biggest vault so far has 609 nodes. I tried to enable as much features as I could to record the plugin at its worse with this number of nodes (I know it's not a lot compared to some vaults with thousands of notes). As you can see, the initialization takes a few seconds but then it runs correctly, just a little bit slower than without the plugin.
+
+![recording initialization with 600 nodes](https://github.com/ElsaTam/obsidian-extended-graph/blob/master/doc/images/600-nodes.gif)
+
+And here is how it handles filtering nodes and links:
+
+![recording filtering with 600 nodes](https://github.com/ElsaTam/obsidian-extended-graph/blob/master/doc/images/600-nodes-filtering.gif)
