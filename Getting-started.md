@@ -9,6 +9,7 @@ Access the plugin settings to select the features you want to use:
 
 # Save your graph settings
 
+Open the graph view.
 When you will enable the plugin, you will be switched to the default state. By default, this state doesn't contain any saved settings and will be like a fresh new graph. If you want to keep your current graph settings:
 1. Open the graph control panel ![image](https://github.com/user-attachments/assets/c4fe2fdd-6317-48b8-856e-ff1a5ed9cd97)
 2. Expends the Extended Graph "Options" section
@@ -19,7 +20,7 @@ Learn more here: [[Graph States]]
 
 # Toggle plugin
 
-Open the graph view. By default, the plugin is disabled for new graphs to prevent performance issues. To activate it:
+By default, the plugin is disabled for new graphs to prevent performance issues. To activate it:
 1. Click the ![plugin icon](https://github.com/user-attachments/assets/196ef14c-8777-4546-8220-eda1d6720ccc) button in the graph view.
 2. If the graph contains too many nodes, the plugin will not enable itself. Adjust the node limit in settings (see [[Performances]]).
 
