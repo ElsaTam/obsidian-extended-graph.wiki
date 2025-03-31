@@ -11,6 +11,7 @@
   - [[Images]]
   - [[Node Shapes]]
   - [[Statistical Visualization]]
+  - [[Node Names]]
   - [[Other Display Options]]
 - [[Export to SVG]]
 - [[Performances]]
