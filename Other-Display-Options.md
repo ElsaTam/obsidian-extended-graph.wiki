@@ -6,3 +6,8 @@ You can leave the setting empty if you want to keep the default.
 In the example below, a value of `0.1` is used.
 
 ![unresolved border node](https://github.com/user-attachments/assets/15a2ce91-8715-4994-b201-f76beed691d8)
+
+# Invert arrows
+
+The "invert arrows" feature allows you to invert the arrows on links between nodes, changing how relationships are visually represented in your graph.
+When enabled, link arrows will point in the opposite direction from the default behavior.
