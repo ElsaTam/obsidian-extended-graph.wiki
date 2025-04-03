@@ -8,6 +8,7 @@
 - Display
   - [[Focus]]
   - [[Folders]]
+  - [[Icons and emojis]]
   - [[Images]]
   - [[Node Shapes]]
   - [[Statistical Visualization]]
