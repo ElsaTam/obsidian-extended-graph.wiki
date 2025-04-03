@@ -16,7 +16,7 @@ When enabled, link arrows will point in the opposite direction from the default 
 
 If you use the Iconic or Iconize community plugin, you can decide to use the icons you chose for each file instead of the usual circle.
 
-Those community plugin don't have a documented API. Therefore, this feature might break if they update their code.
+Those community plugins don't have a documented API. Therefore, this feature might break if they update their code.
 
 ![image](https://github.com/user-attachments/assets/0528dfa0-ad61-4220-8b81-8c51e81769f7)
 
