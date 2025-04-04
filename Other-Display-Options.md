@@ -12,3 +12,14 @@ In the example below, a value of `0.1` is used.
 The "invert arrows" feature allows you to invert the arrows on links between nodes, changing how relationships are visually represented in your graph.
 When enabled, link arrows will point in the opposite direction from the default behavior.
 
+# Triangle arrows
+
+A minor change to use flat triangle arrows instead of curved ones.
+
+Before:
+![default arrows](https://github.com/user-attachments/assets/a0ab28d3-2265-445e-8493-e5b178261e74)
+
+After:
+![triangle arrows](https://github.com/user-attachments/assets/9f7770ba-9802-4afe-b8aa-bd972fffd9d8)
+
+
