@@ -28,6 +28,7 @@ Nodes can be sized or colored based on the following metrics:
 - [Eigenvector centrality](https://en.wikipedia.org/wiki/Eigenvector_centrality): Measures node importance based on the importance of its neighbors
 - Hub centrality (from [HITS](https://en.wikipedia.org/wiki/HITS_algorithm)): Indicates how well a node points to authority nodes
 - Authority centrality (from [HITS](https://en.wikipedia.org/wiki/HITS_algorithm)): Indicates how well a node is pointed to by hub nodes
+- [Topological propagation](https://en.wikipedia.org/wiki/Topological_sorting): Measures how many nodes are connected with forward links (directly and indirectly)
 
 # Link Statistics
 
