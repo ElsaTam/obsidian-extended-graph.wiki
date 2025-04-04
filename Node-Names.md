@@ -26,7 +26,7 @@ Add a background to the node, of the same color as the graph view background, in
 
 Displace the nodes names vertically, by an offset. A positive offset will push the text further down from the node, which is useful to avoid overlapping with the arrow (I recommend a value of `15` for that). A negative offset will move the text upward (with a value of `-55` the text is approximatively centered, depending on the size of the node).
 
-Default: 
+Default (`0`): 
 ![default vertical offset](https://github.com/user-attachments/assets/909818ca-8ef1-4dad-ab65-d65fa7a7c901)
 
 Positive offset (`15`):
