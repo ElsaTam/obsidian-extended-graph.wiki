@@ -24,12 +24,21 @@ Add a background to the node, of the same color as the graph view background, in
 
 # Vertical offset
 
-Displace the nodes names vertically, by an offset. A positive offset will push the text further down from the node, which is useful to avoid overlapping with the arrow (I recommend a value of `15` for that). A negative offset will move the text upward (with a value of `-55` the text is approximatively centered, depending on the size of the node).
+Displace the nodes names vertically, by an offset. A positive offset will push the text further down from the node, which is useful to avoid overlapping with the arrow. A negative offset will move the text upward.
+Reference values (interpolation is not linear):
+- `5`: gap two times wider between node and text
+- `0`: no change
+- `-5`: no gap, the top of the text matches the bottom of the circle
+- `-55`: text in the middle of the node
+- `-105`: text above the node, with no gap
+- `-110`: text above the node, with a gap (same as the default when text is below)
+
+![Reference values for vertical offset](https://raw.githubusercontent.com/ElsaTam/obsidian-extended-graph/refs/heads/master/doc/images/vertical-offset-schema.webp)
 
 Default (`0`): 
 ![default vertical offset](https://github.com/user-attachments/assets/909818ca-8ef1-4dad-ab65-d65fa7a7c901)
 
-Positive offset (`15`):
+Positive offset (`10`):
 ![positive vertical offset](https://github.com/user-attachments/assets/0373b001-a636-4538-aa5d-a1bc8d68356d)
 
 Negative offset (`-55`):
