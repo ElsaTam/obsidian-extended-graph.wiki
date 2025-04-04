@@ -17,3 +17,20 @@ Removes file extensions from displayed names. This is particularly useful for at
 
 Displays a property value instead of the filename when available. You can specify which property to use (for example, "title" or "name"), and the plugin will check each note for this property in the frontmatter or as an inline property if using Dataview.
 If the specified property doesn't exist for a node, the plugin will fall back to the standard filename display.
+
+# Add a background
+
+Add a background to the node, of the same color as the graph view background, in order to make it more visible when it overlaps with other elements.
+
+# Vertical offset
+
+Displace the nodes names vertically, by an offset. A positive offset will push the text further down from the node, which is useful to avoid overlapping with the arrow (I recommend a value of `15` for that). A negative offset will move the text upward (with a value of `-55` the text is approximatively centered, depending on the size of the node).
+
+Default: 
+![[default vertical offset](https://github.com/user-attachments/assets/909818ca-8ef1-4dad-ab65-d65fa7a7c901)
+
+Positive offset (`15`):
+![positive vertical offset](https://github.com/user-attachments/assets/0373b001-a636-4538-aa5d-a1bc8d68356d)
+
+Negative offset (`-55`):
+![negative vertical offset](https://github.com/user-attachments/assets/2163e602-3e1d-4ef1-9c82-73f168a6d4ff)
