@@ -1,3 +1,5 @@
+(Beta only)
+
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
 # Characters limit
