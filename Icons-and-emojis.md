@@ -1,3 +1,5 @@
+(Beta only)
+
 The icons feature allows you to display icons or emojis directly as graph nodes, enhancing visual recognition and organization of your notes. Supports "[Iconic](https://github.com/gfxholo/iconic)" and "[Iconize](https://github.com/FlorianWoelki/obsidian-iconize)" community plugins integration.
 
 ![icons in graph](https://github.com/user-attachments/assets/16792cc3-8a4e-4847-8312-53a42defcf85)
