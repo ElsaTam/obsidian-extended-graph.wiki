@@ -2,6 +2,13 @@
 
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
+# Use interface font
+
+You can choose to make your graph view consistent with the rest of your vault. This will use the interface font for the nodes names.
+
+![using interface font for nodes names](https://github.com/user-attachments/assets/9e1348e2-d948-476f-afcb-756c1a75649d)
+
+
 # Characters limit
 
 Set a maximum number of characters to display for node names. This helps maintain a clean graph appearance when working with files that have long names.
