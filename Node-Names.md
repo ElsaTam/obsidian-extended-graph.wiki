@@ -1,5 +1,3 @@
-(Beta only)
-
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
 # Use interface font
@@ -30,6 +28,13 @@ If the specified property doesn't exist for a node, the plugin will fall back to
 # Add a background
 
 Add a background to the node, of the same color as the graph view background, in order to make it more visible when it overlaps with other elements.
+
+# Dynamic offset
+
+Displace the nodes names vertically relatively to the arrows sizes.
+
+https://github.com/user-attachments/assets/fa8d9940-3e6d-4fc6-a5f9-4b831c7a6b03
+
 
 # Vertical offset
 
