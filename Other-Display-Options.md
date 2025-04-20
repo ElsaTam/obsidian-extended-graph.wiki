@@ -19,14 +19,4 @@ The color of a link is updated to match the node source (or one of them, is the 
 <img width="282" alt="color link based on source" src="https://github.com/user-attachments/assets/58e51139-70db-4cab-9213-8e5f814965fd" />
 
 
-# Triangle arrows
-
-A minor change to use flat triangle arrows instead of curved ones.
-
-Before:
-![default arrows](https://github.com/user-attachments/assets/a0ab28d3-2265-445e-8493-e5b178261e74)
-
-After:
-![triangle arrows](https://github.com/user-attachments/assets/9f7770ba-9802-4afe-b8aa-bd972fffd9d8)
-
 
