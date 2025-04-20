@@ -12,6 +12,13 @@ In the example below, a value of `0.1` is used.
 The "invert arrows" feature allows you to invert the arrows on links between nodes, changing how relationships are visually represented in your graph.
 When enabled, link arrows will point in the opposite direction from the default behavior.
 
+# Color link based on source
+
+The color of a link is updated to match the node source (or one of them, is the link is bidirectional).
+
+<img width="282" alt="color link based on source" src="https://github.com/user-attachments/assets/58e51139-70db-4cab-9213-8e5f814965fd" />
+
+
 # Triangle arrows
 
 A minor change to use flat triangle arrows instead of curved ones.
