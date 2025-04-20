@@ -6,6 +6,7 @@
   - [[Properties]]
   - [[Tags]]
 - Display
+  - [[Arrows]]
   - [[Focus]]
   - [[Folders]]
   - [[Icons and emojis]]
