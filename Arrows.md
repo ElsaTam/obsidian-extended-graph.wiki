@@ -8,10 +8,7 @@ Reverses the direction of arrows on links. By default, arrows point from source 
 
 Changes the arrow shape from the default curved shape to a triangular shape
 
-Before:
 ![default arrows](https://github.com/user-attachments/assets/a0ab28d3-2265-445e-8493-e5b178261e74)
-
-After:
 ![triangle arrows](https://github.com/user-attachments/assets/9f7770ba-9802-4afe-b8aa-bd972fffd9d8)
 
 
