@@ -9,6 +9,16 @@ Several settings are identical to the tag system (see [[Tags]]):
 - Specific Colors
 - Link Type Selection
 
+## Exclude source/target folders
+
+<img width="496" alt="settings exclude source and target folders" src="https://github.com/user-attachments/assets/74a1702f-b7d4-43f7-b4aa-f486c93e3d5e" />
+
+- Links outgoing from (written in) excluded source folders will be removed
+- Links incoming in (targeting a file in) excluded target folders will be removed
+
+For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfolder B/Note target.md]]`, excluding the `Subfolder A` from source folders **OR** excluding the `Subfolder B` from the target folders will remove the link between the two nodes in the graph view.
+
+
 ## Remove Sources/Targets
 
 ![links remove source and targets](https://github.com/user-attachments/assets/638cb499-f311-41ac-9e38-be0e1f05ae40)
