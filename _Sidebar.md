@@ -2,7 +2,7 @@
 - [[Getting Started]]
 - [[Graph States]]
 - Filtering
-  - [[Link Types]]
+  - [[Links]]
   - [[Properties]]
   - [[Tags]]
 - Display
