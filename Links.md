@@ -35,6 +35,17 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 - Colors are assigned based on the chosen color palette or specific color settings
 - Helps visualize different types of relationships directly on the graph
 
+## Draw Multiple Types
+
+![draw multiple types setting](https://github.com/user-attachments/assets/d63d8e87-cdf6-4be7-abc0-7baf46df57b4)
+
+- Toggle to allow the graph to draw lines or curves with multiple colors if a link has multiple types
+- With straight lines, backward and forward link types are merged
+
+![straight links with multiple types](https://github.com/user-attachments/assets/036a6218-dab7-40dd-95c2-3ea83ae06279)
+![curved links with multiple types](https://github.com/user-attachments/assets/530d83f8-2d92-4f4a-a27a-5974f42fbe22)
+
+
 ## Curved Links
 
 ![curved links](https://github.com/user-attachments/assets/547a625c-168c-4852-9ad5-a7d1370c9b18)
