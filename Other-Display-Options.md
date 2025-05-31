@@ -18,11 +18,11 @@ The color of a link is updated to match the node source (or one of them, is the 
 
 <img width="282" alt="color link based on source" src="https://github.com/user-attachments/assets/58e51139-70db-4cab-9213-8e5f814965fd" />
 
-# Spread arcs
+# Spread arcs (beta)
 
 If you have arcs on your graph (for tags or properties), this option will distribute colored arcs around nodes circumferences to utilize available space more effectively. It is particularly useful for nodes with multiple tags or properties, ensuring all arcs remain visible and distinguishable.
 
-# Weight arc length
+# Weight arc length (beta)
 
 Adjusts arc lengths based on the frequency of their associated values. When enabled, more common tags/properties get longer arcs, while less common ones get shorter arcs.
 
@@ -36,7 +36,7 @@ In the below screenshots, the note `Ruth Shaw` has 3 times the tag `#cultist` an
 ![spread and weight arcs after filtering](https://github.com/user-attachments/assets/3a31c77b-6f95-4db6-98b7-0501d776f0e4)
 
 
-# Animate dots on links
+# Animate dots on links (beta)
 
 Hovering over a node triggers animated dots that flow along all connected links, showing the direction of information flow.
 
