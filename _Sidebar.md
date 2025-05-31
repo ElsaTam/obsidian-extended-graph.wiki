@@ -1,7 +1,6 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Graph States]]
-- [[Automation]]
 - Filtering
   - [[Tags]]
   - [[Properties]]
@@ -17,6 +16,7 @@
   - [[Node Names]]
   - [[Other Display Options]]
 - [[Export to SVG]]
+- [[Automation]]
 - [[Performances]]
 - [[Pin Nodes]]
 - [[Examples]]
