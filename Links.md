@@ -54,6 +54,13 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 - Can be set independently for Global or Local view
 - Curved links can help distinguish between multiple connections between the same nodes
 
+## Outline links
+
+![outlined links](https://github.com/user-attachments/assets/ee3d54b6-ce7b-4f52-876a-de7081f565d9)
+
+Add a thin outline around the links and the arrows. If the elements are not opaque, outlines might appear where line and arrow overlap, or be non visible.
+
+
 # Using the Link System
 
 ![image](https://github.com/user-attachments/assets/9d307e1f-bf9d-42c2-b173-cc1ffb4fed01)
