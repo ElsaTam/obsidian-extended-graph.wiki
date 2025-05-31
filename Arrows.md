@@ -35,3 +35,5 @@ Prevents arrows from scaling with zoom level.
 # Custom Color
 
 Allows you to set a specific color for link arrows. All arrows will use the selected custom color instead of the default or link-type-based colors.
+
+![image](https://github.com/user-attachments/assets/3f5aac92-5910-47b1-856a-19ee9eeea039)
