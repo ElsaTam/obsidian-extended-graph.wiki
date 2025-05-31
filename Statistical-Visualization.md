@@ -5,6 +5,8 @@ The Extended Graph plugin can visualize various statistical metrics by adjusting
 
 # Individual Node Size
 
+![node size properties](https://github.com/user-attachments/assets/e2a98c4b-5216-4324-80e3-340746f7103a)
+
 You can choose the size of a file node with a property. Number values found for the specified property will be used as the base size instead of the default size (100).
 
 # Node Statistics
