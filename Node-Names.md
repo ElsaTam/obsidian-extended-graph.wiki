@@ -20,16 +20,16 @@ Removes folder paths from displayed names, showing only the filename portion.
 
 Removes file extensions from displayed names. This is particularly useful for attachment nodes and canvas files.
 
-# Use Property
+# Use Properties
 
-Displays a property value instead of the filename when available. You can specify which property to use (for example, "title" or "name"), and the plugin will check each note for this property in the frontmatter or as an inline property if using Dataview.
-If the specified property doesn't exist for a node, the plugin will fall back to the standard filename display.
+Displays a property value instead of the filename when available. You can specify which properties to use (for example, "title" or "name"), and the plugin will check each note for these properties in the frontmatter or as an inline propertis if using Dataview. The first valid property found will be used.
+If none of the specified property exist for a node, the plugin will fall back to the standard filename display.
 
 # Add a background
 
 Add a background to the node, of the same color as the graph view background, in order to make it more visible when it overlaps with other elements.
 
-# Dynamic offset
+# Dynamic vertical offset
 
 Displace the nodes names vertically relatively to the arrows sizes.
 
