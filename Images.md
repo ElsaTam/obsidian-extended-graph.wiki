@@ -6,10 +6,14 @@ The image feature allows you to show images directly on graph nodes, enhancing v
 
 ## From Properties
 
-![images from properties](https://github.com/user-attachments/assets/24b989b3-0033-4481-a949-ce8e3ad66e0b)
+![images from properties](https://github.com/user-attachments/assets/a865c289-e242-4c86-bafb-a98368aee399)
+
+![images properties](https://github.com/user-attachments/assets/d9d00e5e-ae39-4143-affd-fd4a87c02a71)
+
 
 - Display images specified in the frontmatter properties of notes
 - Configure the property name used to find the image (default: `image`)
+- You can set up multiple properties in order to have fallbacks
 
 ## From Embeds
 
