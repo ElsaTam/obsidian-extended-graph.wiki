@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Graph States]]
+- [[Automation]]
 - Filtering
   - [[Tags]]
   - [[Properties]]
