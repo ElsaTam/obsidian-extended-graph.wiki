@@ -6,9 +6,10 @@ The icons feature allows you to display icons or emojis directly as graph nodes,
 
 # Settings
 
-![icons settings](https://github.com/user-attachments/assets/45d2b78e-de46-476f-b44b-2f2aa97f7dfa)
+![icons settings](https://github.com/user-attachments/assets/efb9eff4-1197-4ed1-b282-d99fe3bfa4a5)
 
-- **Icon property**: specify the property name (key) used to query the icon for each node. The property can be defined in the frontmatter of your notes, or as inline property with Dataview. Supported values can be Unicode emojis (e.g., `icon: 🚀`), or [Lucide](https://lucide.dev/icons/) icon identifiers (e.g., `icon: rocket`)
+
+- **Icon properties**: specify the property names (keys) used to query the icon for each node. The properties can be defined in the frontmatter of your notes, or as inline properties with Dataview. Supported values can be Unicode emojis (e.g., `icon: 🚀`), or [Lucide](https://lucide.dev/icons/) icon identifiers (e.g., `icon: rocket`)
   - Note: Very recent Lucide icons might not be supported, depending on which version of Lucide [is included in Obsidian](https://help.obsidian.md/credits#Lucide)
 - **Use "[Iconic](https://github.com/gfxholo/iconic)" or "[Iconize](https://github.com/FlorianWoelki/obsidian-iconize)"**: Enable this option to use icons set through the "Iconic" or "Iconize" community plugins. Icons defined via these plugins will be automatically displayed on the corresponding graph nodes
   - Note: Since these community plugins don't have external APIs, compatibility may break if their developers make internal changes. The Extended Graph plugin will attempt to maintain support, but updates to either plugin might temporarily affect integration
