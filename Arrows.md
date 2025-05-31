@@ -18,3 +18,20 @@ Changes the arrow shape from the default curved shape to a triangular shape
 <img width="78" alt="opaque arrows" src="https://github.com/user-attachments/assets/f5b79d40-df7b-4b8f-85cb-3e2d03798e02" />
 
 Removes transparency from arrows, making them fully opaque. By default, Obsidian's graph arrows are translucent, allowing you to see links behind them.
+
+When "**Only when zoomed**": Arrows may appear semi-transparent at certain zoom levels to reduce visual clutter
+When "**Always**": Arrows maintain full opacity regardless of zoom level
+
+# Scale
+
+Adjusts the overall size of arrows.
+
+Values greater than 1 increase arrow size. Values less than 1 decrease arrow size. Decimal values are supported (e.g., 0.5, 1.5, 2.0)
+
+# Fixed Size
+
+Prevents arrows from scaling with zoom level.
+
+# Custom Color
+
+Allows you to set a specific color for link arrows. All arrows will use the selected custom color instead of the default or link-type-based colors.
