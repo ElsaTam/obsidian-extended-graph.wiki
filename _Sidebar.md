@@ -2,9 +2,9 @@
 - [[Getting Started]]
 - [[Graph States]]
 - Filtering
-  - [[Links]]
-  - [[Properties]]
   - [[Tags]]
+  - [[Properties]]
+  - [[Links]]
 - Display
   - [[Arrows]]
   - [[Focus]]
