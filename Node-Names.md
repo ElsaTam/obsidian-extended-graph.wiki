@@ -8,10 +8,10 @@ The following CSS rules are supported, with the following default values:
 ```css
 .graph-view.node-text {
     font-family: var(--font-text);
-    font-style: normal;
-    font-variant: normal;
-    font-weight: normal;
-    letter-spacing: 0px; /* needs to have the "px" unit */
+    font-style: normal;   /* normal | italic | oblique */
+    font-variant: normal; /* normal | small-caps */
+    font-weight: normal;  /* normal | bold | bolder | lighter | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 */
+    letter-spacing: 0px;  /* needs to have the "px" unit */
 }
 ```
 
