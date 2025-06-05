@@ -15,6 +15,7 @@
   - [[Statistical Visualization]]
   - [[Node Names]]
   - [[Other Display Options]]
+  - [[CSS Bridge]]
 - [[Export to SVG]]
 - [[Automation]]
 - [[Performances]]
