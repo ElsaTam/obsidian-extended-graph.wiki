@@ -1,30 +1,5 @@
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
-# CSS Bridge
-
-The [bridge provided by the core graph view](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Graph+view+customization) only covers color. I provide a new class to custom the text with CSS, with the class `.graph-view.node-text`.
-
-The following CSS rules are supported, with the following default values:
-```css
-.graph-view.node-text {
-    font-family: var(--font-text);
-    font-style: normal;   /* normal | italic | oblique */
-    font-variant: normal; /* normal | small-caps */
-    font-weight: normal;  /* normal | bold | bolder | lighter | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 */
-    letter-spacing: 0px;  /* needs to have the "px" unit */
-}
-```
-
-For example, if you want to use the interface font instead of the editor font, you can use the folowwing snippet:
-```css
-.graph-view.node-text {
-    font-family: var(--font-interface);
-}
-```
-
-![using interface font for nodes names](https://github.com/user-attachments/assets/9e1348e2-d948-476f-afcb-756c1a75649d)
-
-
 # Characters limit
 
 Set a maximum number of characters to display for node names. This helps maintain a clean graph appearance when working with files that have long names.
