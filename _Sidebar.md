@@ -1,6 +1,6 @@
 - [[Home]]
-- [[Getting Started]]
-- [[Graph States]]
+- [[Getting started]]
+- [[Graph states]]
 - Filtering
   - [[Tags]]
   - [[Properties]]
