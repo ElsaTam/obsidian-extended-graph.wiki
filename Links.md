@@ -75,7 +75,9 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 
 ## Outline links
 
-![outlined links](https://github.com/user-attachments/assets/ee3d54b6-ce7b-4f52-876a-de7081f565d9)
+![outlined links settings](https://github.com/user-attachments/assets/ba695a19-f1a3-44cd-99c1-ed3c11624035)
 
 Add a thin outline around the links and the arrows. If the elements are not opaque, outlines might appear where line and arrow overlap, or be non visible.
+
+![outlined links](https://github.com/user-attachments/assets/ee3d54b6-ce7b-4f52-876a-de7081f565d9)
 
