@@ -4,18 +4,18 @@ The shapes feature allows you to assign different geometric shapes to nodes base
 
 ![shape settings](https://github.com/user-attachments/assets/a3b2ab3e-fc15-4216-819a-89cd072716b5)
 
-# Node Targeting
+# Node targeting
 
 Shapes can be assigned to nodes based on multiple criteria.
 
-**Target Types**
+**Target types**
 - Tags
 - Links
 - Properties
 - File names
 - Folder paths
 
-**Targeting Logic**
+**Targeting logic**
 - Supports regular expressions for pattern matching
 - Combines multiple conditions using AND/OR operations
 - Example: `Property:type is celestial` assigns a triangle to notes with the property "type" set to "celestial"
