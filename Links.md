@@ -35,7 +35,7 @@ Several settings are identical to the tag system (see [[Tags]]):
 For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfolder B/Note target.md]]`, excluding the `Subfolder A` from source folders **OR** excluding the `Subfolder B` from the target folders will remove the link between the two nodes in the graph view.
 
 
-## Remove Sources/Targets
+## Remove sources/targets
 
 ![links remove source and targets](https://github.com/user-attachments/assets/638cb499-f311-41ac-9e38-be0e1f05ae40)
 
@@ -43,7 +43,7 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 - Can be set independently for Global or Local view
 - Useful for cleaning up the graph when focusing on specific connection types
 
-## Color Links
+## Color links
 
 ![color links](https://github.com/user-attachments/assets/7ebe4753-663a-4de7-8e46-ea24cc1ef4bc)
 
