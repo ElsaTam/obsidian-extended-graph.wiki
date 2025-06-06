@@ -5,7 +5,7 @@ After installing the plugin, you might need to reload Obsidian, if the plugin do
 Access the plugin settings to select the features you want to use:
 - Show [[Tags]] and use them to filter nodes.
 - Show [[Properties]] and use them to filter nodes.
-- Assign [[Link Types]] using properties and use them to filter links.
+- Assign [[Links]] types using properties and use them to filter links.
 - Add [[Images]] to nodes, or [[Icons and emojis]]
 - Change [[Node Shapes]] to use triangles, squares, stars, etc.
 - Show [[Folders]] area around nodes.
