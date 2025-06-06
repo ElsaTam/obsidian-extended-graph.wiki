@@ -53,3 +53,4 @@ If the legend is hidden, you can show it with the tags button:
 
 ![legend button](https://github.com/user-attachments/assets/8b44afaa-b5aa-4f2c-88f1-9b3aabdf6306)
 
+By default, arcs length are computed to a fixed size relatively to the number of tags _in total_ (not just in the note), which allows the arc of a certain tag to always be placed at the same angle. You can change that in the [Other display options](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Other-Display-Options#spread-arcs) section.
