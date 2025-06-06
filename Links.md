@@ -3,11 +3,13 @@ The link system allows you to filter and visualize connections between notes bas
 # Types
 
 A link has a type if it is associated to a property. For example, with the following frontmatter for the note `Luo Ji.md`:
+```
 ---
 lover: "[[Zhuang Yan]]"
 friends:
   - "[[Da Shi]]"
 ---
+```
 The link from `Luo Ji` to `Zhuang Yan` will have the type `lover`, and the link from `Luo Ji` to `Da Shi` will have the type `friend`.
 
 Like the property system, link type filtering and visualization are compatible with **Dataview** plugin inline properties. For example, this would work too: `[lover:: [[Zhuang Yan]]]`, `[friend:: [[Da Shi]]]`.
