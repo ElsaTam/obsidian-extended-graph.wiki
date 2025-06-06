@@ -42,4 +42,6 @@ Hovering over a node triggers animated dots that flow along all connected links,
 
 ![Animate dots on links](https://github.com/user-attachments/assets/9c8ad6c2-88c7-4d69-a12c-c00926117110)
 
+# Horizontal legend
 
+Enable this option to display the legend block horizontally at the bottom of the graph view instead of vertically on the side.
