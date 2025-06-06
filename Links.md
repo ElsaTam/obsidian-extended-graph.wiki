@@ -1,5 +1,17 @@
 The link system allows you to filter and visualize connections between notes based on their link types. Similar to the [[Tags]] and [[Properties]] systems, you can filter the graph to show only specific types of connections and visualize these types directly through colored links.
 
+# Types
+
+A link has a type if it is associated to a property. For example, with the following frontmatter for the note `Luo Ji.md`:
+---
+lover: "[[Zhuang Yan]]"
+friends:
+  - "[[Da Shi]]"
+---
+The link from `Luo Ji` to `Zhuang Yan` will have the type `lover`, and the link from `Luo Ji` to `Da Shi` will have the type `friend`.
+
+Like the property system, link type filtering and visualization are compatible with **Dataview** plugin inline properties. For example, this would work too: `[lover:: [[Zhuang Yan]]]`, `[friend:: [[Da Shi]]]`.
+
 # Settings
 
 Several settings are identical to the tag system (see [[Tags]]):
@@ -69,6 +81,4 @@ Add a thin outline around the links and the arrows. If the elements are not opaq
 - Links of disabled types will be hidden from the graph
 - If "Remove sources" or "Remove targets" is enabled, corresponding nodes may also be hidden
 
-# Compatible with Dataview
 
-Like the property system, link type filtering and visualization are compatible with Dataview plugin properties. Which means that if you write `[friend:: [[Ruth Shaw]]]` in the note `Lewis Hunter`, a link of type `friend` will be created from `Lewis Hunter` to `Ruth Shaw`.
