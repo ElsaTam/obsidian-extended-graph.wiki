@@ -1,11 +1,19 @@
-# Configure Features
+After installing the plugin, you might need to reload Obsidian, if the plugin doesn't seem to load in your graph views.
+
+# Configure features
 
 Access the plugin settings to select the features you want to use:
-- [[Tags]]: Use tags found in notes to filter graph nodes.
-- [[Properties]]: Filter nodes based on selected properties. Inline properties (`[type:: plugin]`) are supported if you use Dataview.
-- [[Link Types]]: Assign link types using properties. Inline properties (`[subject:: [[graph]]]`) are supported if you use Dataview.
-- [[Images]]: Add images to nodes if a property (e.g., `image`) in the frontmatter contains a link to an image. You can customize the property key.
+- Show [[Tags]] and use them to filter nodes.
+- Show [[Properties]] and use them to filter nodes.
+- Assign [[Link Types]] using properties and use them to filter links.
+- Add [[Images]] to nodes, or [[Icons and emojis]]
+- Change [[Node Shapes]] to use triangles, squares, stars, etc.
+- Show [[Folders]] area around nodes.
+- Use [[Statistical Visualization]] options.
+- Customize [[Arrows]], [[Node Names]], and [[Other Display Options]]
 - and others
+
+If you now you have a good computer, you can increase the number of maximum nodes in the [[Performances]] settings section. The default is 20, for security reasons, but it should be safe to increase it at least to 100 on most of computers. Still, I recommend to first try the plugin on a sub-portion of your graph, or in a local graph, where number of nodes is limited.
 
 # Save your graph settings
 
