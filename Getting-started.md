@@ -3,14 +3,14 @@ After installing the plugin, you might need to reload Obsidian, if the plugin do
 # Configure features
 
 Access the plugin settings to select the features you want to use:
-- Show [[Tags]] and use them to filter nodes.
-- Show [[Properties]] and use them to filter nodes.
-- Assign [[Links]] types using properties and use them to filter links.
-- Add [[Images]] to nodes, or [[Icons and emojis]]
-- Change [[Node Shapes]] to use triangles, squares, stars, etc.
-- Show [[Folders]] area around nodes.
-- Use [[Statistical Visualization]] options.
-- Customize [[Arrows]], [[Node Names]], and [[Other Display Options]]
+- Show [[tags]] and use them to filter nodes.
+- Show [[properties]] and use them to filter nodes.
+- Assign [[links]] types using properties and use them to filter links.
+- Add [[images]] to nodes, or [[icons and emojis]]
+- Change [[node shapes]] to use triangles, squares, stars, etc.
+- Show [[folders]] area around nodes.
+- Use [[statistical visualization]] options.
+- Customize [[arrows]], [[node names]], and [[other display options]]
 - and others
 
 If you now you have a good computer, you can increase the number of maximum nodes in the [[Performances]] settings section. The default is 20, for security reasons, but it should be safe to increase it at least to 100 on most of computers. Still, I recommend to first try the plugin on a sub-portion of your graph, or in a local graph, where number of nodes is limited.
