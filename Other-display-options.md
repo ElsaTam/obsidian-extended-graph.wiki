@@ -12,6 +12,9 @@ In the example below, a value of `0.1` is used.
 The "invert arrows" feature allows you to invert the arrows on links between nodes, changing how relationships are visually represented in your graph.
 When enabled, link arrows will point in the opposite direction from the default behavior.
 
+> [!WARNING]
+> If you use statistical visualization, this doesn't affect them. You have to enable the [corresponding option](https://github.com/ElsaTam/obsidian-extended-graph/wiki/Statistical-visualization#reverse-graph-to-compute-node-statistics) for the statistics computations.
+
 # Color link based on source
 
 The color of a link is updated to match the node source (or one of them, is the link is bidirectional).
