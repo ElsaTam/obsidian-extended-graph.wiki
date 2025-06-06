@@ -4,11 +4,11 @@ The focus feature helps you track your currently active note within the graph by
 
 ![focus feature](https://github.com/user-attachments/assets/6987d5cd-0156-45cf-a20b-488044ad59ec)
 
-## Enable Focus
+## Enable focus
 - When enabled, the node corresponding to your active note will be enlarged
 - Automatically updates as you navigate between notes
 
-## Scale Factor
+## Scale factor
 - Determines how much the focused node is enlarged
 - Default value: 1.8 (80% larger than normal nodes)
 
