@@ -3,13 +3,15 @@ The Extended Graph plugin can visualize various statistical metrics by adjusting
 ![Statistical Visualization](https://github.com/user-attachments/assets/bc07a3d0-f0de-4ec3-b229-d4e4f2830363)
 ![Statistical Visualization settings](https://github.com/user-attachments/assets/54491577-b27e-4705-acdb-ca974328af93)
 
-# Individual Node Size
+# Settings
+
+## Individual node size
 
 ![node size properties](https://github.com/user-attachments/assets/e2a98c4b-5216-4324-80e3-340746f7103a)
 
 You can choose the size of a file node with a property. Number values found for the specified property will be used as the base size instead of the default size (100).
 
-# Node Statistics
+## Node statistics
 
 Nodes can be sized or colored based on the following metrics:
 
@@ -32,7 +34,7 @@ Nodes can be sized or colored based on the following metrics:
 - Authority centrality (from [HITS](https://en.wikipedia.org/wiki/HITS_algorithm)): Indicates how well a node is pointed to by hub nodes
 - [Topological propagation](https://en.wikipedia.org/wiki/Topological_sorting): Measures how many nodes are connected with forward links (directly and indirectly)
 
-# Link Statistics
+## Link statistics
 
 These metrics require the [Graph Analysis](https://github.com/SkepticMystic/graph-analysis) plugin to be enabled. Please see the documentation of this plugin for more information.
 
@@ -44,6 +46,10 @@ These metrics require the [Graph Analysis](https://github.com/SkepticMystic/grap
 - [Overlap Coefficient](https://en.wikipedia.org/wiki/Overlap_coefficient): Measures the overlap between node neighborhoods
 - Sentiment
 - [Co-Citations](https://en.wikipedia.org/wiki/Co-citation): Measures how often two nodes are cited together
+
+## Reverse graph to compute node statistics
+
+The Obsidian graph is oriented, meaning that links have a direction (from source to target). This impacts multiple statistics depending on graph analysis and edge orientations. If you want to reverse this and use a direction from target to source, enable this feature.
 
 # Notes
 
