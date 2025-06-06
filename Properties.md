@@ -8,7 +8,7 @@ The settings are the same as for the [[Tags]] feature, please see the details th
 
 The properties system is compatible with [Dataview](https://github.com/blacksmithgu/obsidian-dataview) plugin properties, allowing you to also use inline properties and their values.
 
-# Using the Properties System
+# Using the properties system
 
 ![properties in graph](https://github.com/user-attachments/assets/f433280d-73ae-44fb-8893-60aa3e161635)
 
