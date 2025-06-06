@@ -11,7 +11,7 @@ A graph state includes:
 - Core graph settings (search filter is not saved)
 
 > [!IMPORTANT]
-> Manual Saving Required!
+> Manual saving required!
 >
 > **Changes to your graph configuration are not automatically saved.** You must explicitly save your changes by clicking the save icon to preserve your current state.
 
@@ -32,6 +32,7 @@ First, you must display the state management bar.
 4. Confirm to save
 
 ## Loading states
+
 - Select a previously saved state from the state menu
 - The graph will update to match the saved configuration
 
