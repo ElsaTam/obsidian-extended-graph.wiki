@@ -64,7 +64,7 @@ See documentation about [attribute selectors](https://developer.mozilla.org/en-U
 
 ## Examples
 
-For example, let's name `extended-graph-snippet.css` the snippet used to customize the graph view through this plugin.
+For example, let's name `extended-graph.css` the snippet used to customize the graph view through this plugin.
 
 The following rules need to be inside:
 ```css
@@ -90,7 +90,7 @@ The following rules need to be inside:
 
 And the following can be kept out of the snippet to reduce computation cost:
 ```css
-/* Related to the graph but natively supported, no need to include it in extended-graph-snippet.css */
+/* Related to the graph but natively supported, no need to include it in extended-graph.css */
 .graph-view.color-text {
     color: var(--color-accent);
 }
