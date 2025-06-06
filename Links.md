@@ -51,7 +51,7 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 - Colors are assigned based on the chosen color palette or specific color settings
 - Helps visualize different types of relationships directly on the graph
 
-## Draw Multiple Types
+## Draw multiple types
 
 ![draw multiple types setting](https://github.com/user-attachments/assets/d63d8e87-cdf6-4be7-abc0-7baf46df57b4)
 
@@ -62,7 +62,7 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 ![curved links with multiple types](https://github.com/user-attachments/assets/530d83f8-2d92-4f4a-a27a-5974f42fbe22)
 
 
-## Curved Links
+## Curved links
 
 ![curved links settings](https://github.com/user-attachments/assets/42f8786b-4bab-4aaf-bd2d-e22049f1c1d8)
 
@@ -78,14 +78,4 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 ![outlined links](https://github.com/user-attachments/assets/ee3d54b6-ce7b-4f52-876a-de7081f565d9)
 
 Add a thin outline around the links and the arrows. If the elements are not opaque, outlines might appear where line and arrow overlap, or be non visible.
-
-
-# Using the Link System
-
-![image](https://github.com/user-attachments/assets/9d307e1f-bf9d-42c2-b173-cc1ffb4fed01)
-
-- Use the legend to toggle specific link types
-- Links of disabled types will be hidden from the graph
-- If "Remove sources" or "Remove targets" is enabled, corresponding nodes may also be hidden
-
 
