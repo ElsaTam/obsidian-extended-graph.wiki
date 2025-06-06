@@ -64,11 +64,14 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 
 ## Curved Links
 
-![curved links](https://github.com/user-attachments/assets/547a625c-168c-4852-9ad5-a7d1370c9b18)
+![curved links settings](https://github.com/user-attachments/assets/42f8786b-4bab-4aaf-bd2d-e22049f1c1d8)
 
 - Toggle between straight and curved link representations
 - Can be set independently for Global or Local view
 - Curved links can help distinguish between multiple connections between the same nodes
+
+![curved links](https://github.com/user-attachments/assets/72b7685f-3238-449d-a1c5-f56eeca49ac2)
+
 
 ## Outline links
 
