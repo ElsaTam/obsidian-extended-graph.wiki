@@ -1,6 +1,6 @@
 Graph states allow you to save and restore specific configurations of your graph view. This is essential for maintaining consistent visualizations across sessions.
 
-# What Gets Saved
+# What gets saved
 
 A graph state includes:
 - Disabled tags
@@ -15,14 +15,14 @@ A graph state includes:
 >
 > **Changes to your graph configuration are not automatically saved.** You must explicitly save your changes by clicking the save icon to preserve your current state.
 
-# Managing States
+# Managing states
 
 First, you must display the state management bar.
 
 ![open state settings](https://github.com/user-attachments/assets/4f82f3d0-38fe-4e42-9205-f87ff2ecf15b)
 
 
-## Saving a New State
+## Saving a new state
 
 ![add state](https://github.com/user-attachments/assets/1826efb9-f4dc-4166-9292-8882370d5971)
 
@@ -31,11 +31,11 @@ First, you must display the state management bar.
 3. Provide a name for your state
 4. Confirm to save
 
-## Loading States
+## Loading states
 - Select a previously saved state from the state menu
 - The graph will update to match the saved configuration
 
-## Updating States
+## Updating states
 
 ![update state](https://github.com/user-attachments/assets/d4d66459-bdb6-49b7-a98b-3661b09b8663)
 
