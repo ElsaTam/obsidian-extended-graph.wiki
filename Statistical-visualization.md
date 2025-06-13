@@ -36,7 +36,7 @@ Nodes can be sized or colored based on the following metrics:
 
 ## Link statistics
 
-- [Number of occurences]: Count the number of time a link exists in a node
+- Number of occurences: Count the number of time a link exists in a node
 
 The following metrics require the [Graph Analysis](https://github.com/SkepticMystic/graph-analysis) plugin to be enabled. Please see the documentation of this plugin for more information.
 
