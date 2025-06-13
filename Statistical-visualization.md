@@ -36,15 +36,17 @@ Nodes can be sized or colored based on the following metrics:
 
 ## Link statistics
 
-These metrics require the [Graph Analysis](https://github.com/SkepticMystic/graph-analysis) plugin to be enabled. Please see the documentation of this plugin for more information.
+- [Number of occurences]: Count the number of time a link exists in a node
+
+The following metrics require the [Graph Analysis](https://github.com/SkepticMystic/graph-analysis) plugin to be enabled. Please see the documentation of this plugin for more information.
 
 - [Adamic-Adar](https://en.wikipedia.org/wiki/Adamic%E2%80%93Adar_index): Measures connection strength based on shared neighbors
-- [Bag of Words](https://en.wikipedia.org/wiki/Bag-of-words_model): Analyzes similarity based on note content
+- [Bag of Words](https://en.wikipedia.org/wiki/Bag-of-words_model): Analyzes similarity based on note content (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 - [Clustering Coefficient](https://en.wikipedia.org/wiki/Clustering_coefficient): Measures how connected a node's neighbors are to each other
 - [Jaccard](https://en.wikipedia.org/wiki/Jaccard_index): Compares the overlap of connections between nodes
-- [Otsuka-Ochiai Coefficient](https://en.wikipedia.org/wiki/Cosine_similarity)
+- [Otsuka-Ochiai Coefficient](https://en.wikipedia.org/wiki/Cosine_similarity) (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 - [Overlap Coefficient](https://en.wikipedia.org/wiki/Overlap_coefficient): Measures the overlap between node neighborhoods
-- Sentiment
+- Sentiment (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 - [Co-Citations](https://en.wikipedia.org/wiki/Co-citation): Measures how often two nodes are cited together
 
 ## Reverse graph to compute node statistics
