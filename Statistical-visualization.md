@@ -3,6 +3,9 @@ The Extended Graph plugin can visualize various statistical metrics by adjusting
 ![Statistical Visualization](https://github.com/user-attachments/assets/bc07a3d0-f0de-4ec3-b229-d4e4f2830363)
 ![Statistical Visualization settings](https://github.com/user-attachments/assets/54491577-b27e-4705-acdb-ca974328af93)
 
+> [!WARNING]
+> If your vault has a lot of files and links, the computations of the statistical values might take a while. And it is done everytime you change the selection, or when you open Obsidian. I am working on a way to improve that.
+
 # Settings
 
 ## Individual node size
