@@ -12,6 +12,7 @@ The following rules are supported to customize node labels with the selector `.g
 ```css
 .graph-view.node-text {
     font-family: ;
+    font-size: 14px;      /* needs to have the "px" unit */
     font-style: normal;   /* normal | italic | oblique */
     font-variant: normal; /* normal | small-caps */
     font-weight: normal;  /* normal | bold | bolder | lighter | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 */
