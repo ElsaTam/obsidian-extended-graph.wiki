@@ -37,7 +37,7 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 
 ## Remove sources/targets
 
-![links remove source and targets](https://github.com/user-attachments/assets/638cb499-f311-41ac-9e38-be0e1f05ae40)
+![links remove source and targets](https://github.com/user-attachments/assets/dd48f6f9-5164-4cae-9258-6f5bc309cef6)
 
 - When disabling a link type, you can choose to also remove the source or target nodes
 - Can be set independently for Global or Local view
@@ -50,6 +50,17 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 - Toggle to display links in colors corresponding to their types
 - Colors are assigned based on the chosen color palette or specific color settings
 - Helps visualize different types of relationships directly on the graph
+
+## Display and color labels
+
+![display and color labels setting](https://github.com/user-attachments/assets/d7c227df-635f-4769-af72-f44bac4528a4)
+
+- Add the type directly on the link
+- Use the default font color or the color associated to the type
+- If you have multiple types on a link, labels are shown if there is room for them, avoiding clustering
+
+<img width="363" height="540" alt="image" src="https://github.com/user-attachments/assets/63619388-90e1-4ca7-9d67-fae272bc5f54" />
+
 
 ## Draw multiple types
 
@@ -64,11 +75,12 @@ For example, if the note `Subfolder A/Note Source.md` contains the link `[[Subfo
 
 ## Curved links
 
-![curved links settings](https://github.com/user-attachments/assets/42f8786b-4bab-4aaf-bd2d-e22049f1c1d8)
+![curved links settings](https://github.com/user-attachments/assets/c40a6b3f-1bcf-4383-81b4-1234a2bb241f)
 
 - Toggle between straight and curved link representations
 - Can be set independently for Global or Local view
 - Curved links can help distinguish between multiple connections between the same nodes
+- Choose the curvature factor to have more or less flat curves
 
 ![curved links](https://github.com/user-attachments/assets/72b7685f-3238-449d-a1c5-f56eeca49ac2)
 
