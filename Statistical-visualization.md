@@ -40,7 +40,7 @@ Nodes can be sized or colored based on the following metrics:
 - Hub centrality (from [HITS](https://en.wikipedia.org/wiki/HITS_algorithm)): Indicates how well a node points to authority nodes
 - Authority centrality (from [HITS](https://en.wikipedia.org/wiki/HITS_algorithm)): Indicates how well a node is pointed to by hub nodes
 - [Topological propagation](https://en.wikipedia.org/wiki/Topological_sorting): Measures how many nodes are connected with forward links (directly and indirectly)
-- Sentiment (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
+- [Sentiment](https://en.wikipedia.org/wiki/Sentiment_analysis) (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 
 ## Link statistics
 
