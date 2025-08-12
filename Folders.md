@@ -20,4 +20,4 @@ If you don't want the full path to be displayed, you can enable this feature tha
 
 # Customization
 
-⌛ **In Beta**, the [[CSS bridge]] feature gives you some control over the appearance of the folder areas.
+The [[CSS bridge]] feature gives you some control over the appearance of the folder areas.
