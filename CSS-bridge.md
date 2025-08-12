@@ -54,7 +54,20 @@ For example:
 - `.graph-view:is(.color-text, .node-text)[data-path^="ImportantStuff/"]` will target nodes inside the folder `ImportantStuff`
 - `.graph-view.folder[data-path="School/" i]` will target the visual box for the folders `School`, case-insensitive
 
+In a similar way, each link can be targeted with the `data-source` and `data-target` attributes, set respectively to the source path and target path.
+
 See documentation about [attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors) for more info on how to use the selectors.
+
+You can also use the class `is-current` to style the style of the current node in the local graph:
+```css
+.graph-view.color-text.is-current {
+    color: red;
+}
+
+.graph-view.node-text.is-current {
+    font-variant: small-caps;
+}
+```
 
 # ⚠️ Restrictions
 
@@ -69,6 +82,11 @@ The following rules need to be inside:
 ```css
 .graph-view.node-text {
     font-style: italic;
+}
+
+/* Even if .color-text is a native class, .is-current is not */
+.graph-view.color-text.is-current {
+    color: red;
 }
 
 .graph-view.folder {
