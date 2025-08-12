@@ -4,10 +4,16 @@ The pin feature allows you to fix file nodes at specific positions in your graph
 
 # Pin one node
 
-- Right-click on any file node to access the pin/unpin option
-- Pinned nodes remain in place when the graph is rearranged
-- Only works with file nodes (not applicable to tags or unresolved links)
-- Unpin nodes the same way to allow them to move freely again
+You have different option to pin a single node:
+- Right-click on any file node to access the pin/unpin option from the contextual menu
+- *Or* enable the Radial menu (in the `Inputs` setting section) and access the pin action from there
+- *Or* use the combination `Alt + right click` on a node. The `Alt` modifier can be changed in the `Inputs` setting section
+
+You can then unpin nodes the same way to allow them to move freely again
+
+# Pin selected nodes
+
+See [[Select nodes]].
 
 # Pin multiple nodes
 
