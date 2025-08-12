@@ -1,39 +1,41 @@
-# Node Selection
+# Node selection
 
 The node selection feature allows you to select multiple nodes simultaneously and perform bulk operations on them, making it easier to organize and manipulate large groups of nodes in your graph.
 
 ![node selection](https://github.com/user-attachments/assets/77c7152e-c71f-46ed-82bc-8907b8dcc37a)
 
-# Selection Methods
+# Selection methods
 
-## Rectangle Selection
+## Rectangle selection
 
 - Hold **Shift** (configurable in settings) and click-drag with the left mouse button to draw a selection rectangle
 - All nodes within the rectangle area will be selected
 - The selection rectangle is visually indicated during the drag operation
 
-## Command-Based Selection
+## Command-based selection
 
 Use the available commands to quickly select nodes:
 
-- **Select All Nodes**: Selects every visible node in the current graph view
-- **Invert Selection**: Reverses the current selection (selected nodes become unselected, unselected nodes become selected)
+- **Select all nodes**: Selects every visible node in the current graph view
+- **Invert selection**: Reverses the current selection (selected nodes become unselected, unselected nodes become selected)
 
-# Operations on Selected Nodes
+As any command, you can bind hotkeys to these commands (for example `Ctrl + A` and `Ctrl + I`). They won't be triggered if no graph view is focused.
+
+# Operations on selected nodes
 
 Once you have nodes selected, you can perform the following bulk operations:
 
-## Drag Multiple Nodes
+## Drag multiple nodes
 - Click and drag any selected node to move all selected nodes together
 - Maintains relative positioning between selected nodes during movement
 - Useful for repositioning groups of related notes
 
-## Pin Multiple Nodes
+## Pin multiple nodes
 - Pin all selected nodes to their current positions simultaneously
 - Prevents the selected nodes from moving when the graph is rearranged
 - Particularly useful when combined with "Select All" to fix the entire graph layout (don't forget to save your state)
 
-# Clearing Selection
+# Clearing selection
 
 You can clear the current selection in several ways:
 
