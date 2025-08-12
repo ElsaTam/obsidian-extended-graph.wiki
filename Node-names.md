@@ -1,5 +1,9 @@
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
+# Always show when hovering neighbor node
+
+By default, when the graph is zoomed out enough to have the nodes names disappeared, hovering a node will only reveal its name. This settings extends this behavior to direct neighbors in order to see which node is connected to the targeted one, even from afar.
+
 # Characters limit
 
 Set a maximum number of characters to display for node names. This helps maintain a clean graph appearance when working with files that have long names.
@@ -24,10 +28,9 @@ Add a background to the node, of the same color as the graph view background, in
 
 # Dynamic vertical offset
 
-Displace the nodes names vertically relatively to the arrows sizes.
+Displace the nodes names vertically relatively to the node itself and the elements around it (arrows, arcs, shape), to avoid any overlap.
 
 https://github.com/user-attachments/assets/fa8d9940-3e6d-4fc6-a5f9-4b831c7a6b03
-
 
 # Vertical offset
 
