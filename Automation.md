@@ -12,6 +12,20 @@ By default, the extended graph plugin will not override the default state settin
 
 This setting allows you to override this behavior and let the plugin automatically save your current settings to your default state, so they are both in sync.
 
+# Save configuration with state
+
+With this setting, you can associate a configuration with a state. When you create a new state or save an existing one, if this option is enabled, the configuration will also be exported under the same name as the state. Then, whenever you switch back to this state, the configuration will be loaded in order to change the settings for this graph view.
+
+Concretely, the configuration is saved with an additional field `"stateID"` equal to the associated stateID. Which means that:
+- If you manually export a configuration under the same name, the field `stateID` will be deleted and the connection will be lost
+- If you rename the state or the config file, the connection will still be active but the names won't match anymore
+
+Note that the plugin has to be reloaded in order to properly load the new configuration.
+
+When you want to import a configuration from the settings pannel, every configuration associated to a state will be displayed with the `(🔗 state)` label.
+
+<img width="190" height="236" alt="image" src="https://github.com/user-attachments/assets/fc5545ed-c00c-40a2-8284-7059a4d10a4a" />
+
 # Starting state
 
 This setting allows you to automatically load a specific graph configuration when the plugin starts, ensuring consistency across sessions. See [[Graph States]] for more information about creating and managing states.
