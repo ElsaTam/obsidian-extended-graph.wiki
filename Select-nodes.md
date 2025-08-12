@@ -19,7 +19,7 @@ Use the available commands to quickly select nodes:
 - **Select all nodes**: Selects every visible node in the current graph view
 - **Invert selection**: Reverses the current selection (selected nodes become unselected, unselected nodes become selected)
 
-As any command, you can bind hotkeys to these commands (for example `Ctrl + A` and `Ctrl + I`). They won't be triggered if no graph view is focused.
+As any command, you can bind hotkeys to these commands (for example `Ctrl + A` and `Ctrl + I`). They will only be triggered in the active graph view.
 
 # Operations on selected nodes
 
