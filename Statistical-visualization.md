@@ -23,9 +23,9 @@ Nodes can be sized or colored based on the following metrics:
 
 **Basic Metrics**
 - Constant
-- Number of backlinks
-- Number of forward links
-- Number of unique forward links
+- Number of backlinks (unique or counting duplicates)
+- Number of forward links (unique or counting duplicates)
+- Number of links (unique or counting duplicates)
 - File name length
 - Number of tags
 - Time since file creation
@@ -42,10 +42,17 @@ Nodes can be sized or colored based on the following metrics:
 - [Topological propagation](https://en.wikipedia.org/wiki/Topological_sorting): Measures how many nodes are connected with forward links (directly and indirectly)
 - [Sentiment](https://en.wikipedia.org/wiki/Sentiment_analysis) (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 
+## Node size range
+
+The size of the nodes are scaled by a factor in a range mapped to the values of all the nodes, by a linear interpolation. You can choose the minimum and maximum of the scaling factor, which will define how much nodes are scaled down/up based on the associated metric.
+
+## Reverse graph to compute node statistics
+
+The Obsidian graph is oriented, meaning that links have a direction (from source to target). This impacts multiple statistics depending on graph analysis and edge orientations. If you want to reverse this and use a direction from target to source, enable this feature.
+
 ## Link statistics
 
 - Number of occurences: Count the number of time a link exists in a node
-
 - [Adamic-Adar](https://en.wikipedia.org/wiki/Adamic%E2%80%93Adar_index): Measures connection strength based on shared neighbors
 - [Bag of Words](https://en.wikipedia.org/wiki/Bag-of-words_model): Analyzes similarity based on note content (also requires [NLP](https://github.com/SkepticMystic/nlp) plugin)
 - [Clustering Coefficient](https://en.wikipedia.org/wiki/Clustering_coefficient): Measures how connected a node's neighbors are to each other
@@ -56,10 +63,6 @@ Nodes can be sized or colored based on the following metrics:
 
 > [!NOTE]
 > The following metrics are taken from the [Graph Analysis](https://github.com/SkepticMystic/graph-analysis) plugin. If you like the usage of this metrics, please check out this amazing plugin that gives you plenty of insightful metrics for your vault.
-
-## Reverse graph to compute node statistics
-
-The Obsidian graph is oriented, meaning that links have a direction (from source to target). This impacts multiple statistics depending on graph analysis and edge orientations. If you want to reverse this and use a direction from target to source, enable this feature.
 
 ## Recompute when graph changes
 
