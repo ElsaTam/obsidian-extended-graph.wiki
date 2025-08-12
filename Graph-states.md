@@ -49,14 +49,18 @@ First, you must display the state management bar.
 
 By default, when enabling the extended graph view, no state is applied. You can change that in the plugin settings, with the "Starting state" dropdown.
 
-# Notes
-
 ## Changing the default state
 
 The default state is protected and cannot be modified through regular saving or deletion. However, you can update its core settings using the "Save for default state" button found in the graph controls.
 
 ![Save for default state](https://github.com/user-attachments/assets/73182d1b-24c4-4650-9a0e-84eb56bc2d0e)
 
+# Notes
+
 ## When plugin is disabled
 
 When you disable the plugin, the graph view reverts to its original settings - the ones that were in place before the plugin was enabled. If you want to preserve your current graph settings for use without the plugin, use the "Save for native state" button in the graph controls. These settings will then become your new baseline when using the graph view without the plugin.
+
+## Automation
+
+Some of this process can be automated. Please check the [[Automation]] page.
