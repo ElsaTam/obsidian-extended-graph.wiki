@@ -17,6 +17,7 @@
   - [[Other display options]]
   - [[CSS bridge]]
 - [[Pin nodes]]
+- [[Select nodes]]
 - [[Export to SVG]]
 - [[Automation]]
 - [[Performances]]
