@@ -1,8 +1,6 @@
 Obsidian offers some [CSS customization](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/Guides/Graph+view+customization) of the graph via a bridge. I used the same idea and extended the customization possibilities.
 
-This is still in Beta, and may cause performance drops. You can disable it in the settings, in the `Beta` section.
-
-Please, if you try this feature and encounter any issue, [report it](https://github.com/ElsaTam/obsidian-extended-graph/issues) on GitHub.
+Since this may cause performance drops, the setting is available in the `Performances` section.
 
 # Customizable elements
 
