@@ -4,7 +4,7 @@
 - Filtering
   - [[Tags]]
   - [[Properties]]
-  - [[Links]]
+  - [[Links types]]
   - [[Filtering (others)]]
 - Display
   - [[Arrows]]
