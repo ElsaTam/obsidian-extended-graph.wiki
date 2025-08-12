@@ -4,7 +4,7 @@ The icons feature allows you to display icons or emojis directly as graph nodes,
 
 # Settings
 
-![icons settings](https://github.com/user-attachments/assets/efb9eff4-1197-4ed1-b282-d99fe3bfa4a5)
+![icons settings](https://github.com/user-attachments/assets/17a678b0-534e-4443-a76f-1068587c1f36)
 
 
 - **Icon properties**: specify the property names (keys) used to query the icon for each node. The properties can be defined in the frontmatter of your notes, or as inline properties with Dataview. Supported values can be Unicode emojis (e.g., `icon: 🚀`), or [Lucide](https://lucide.dev/icons/) icon identifiers (e.g., `icon: rocket`)
@@ -13,6 +13,15 @@ The icons feature allows you to display icons or emojis directly as graph nodes,
   - Note: Since these community plugins don't have external APIs, compatibility may break if their developers make internal changes. The Extended Graph plugin will attempt to maintain support, but updates to either plugin might temporarily affect integration
 - **Use "[Iconic](https://github.com/gfxholo/iconic)" or "[Iconize](https://github.com/FlorianWoelki/obsidian-iconize)" for color**: when enabled, icons will use the same colors as defined in the "Iconic" or "Iconize" plugins. When disabled, icons will use the default color of their respective nodes.
 - **Use the icon of a parent folder**: if no icon is set for a file itself, this option allows the plugin to look for icons defined on parent folders. It creates a visual hierarchy that helps identify related notes by folder structure.
+- **Background opacity**: Lets you add a background behind the icon, which combines well with the shape feature. If you don't want any background, set the opacity to 0.
+- **Use icon color for the background**: Instead of having the background with the default node color, use the icon color if it is set. For emojis, the average color is used.
+- **Border width**: Adds a border to the shape of the node in which the icon is included.
+<img height="90" alt="image" src="https://github.com/user-attachments/assets/1397d329-0a20-4cc3-b052-9ab2e46d5bb2" />
+<img height="90" alt="image" src="https://github.com/user-attachments/assets/fab88360-910b-4a08-8cab-7d2e56da503f" />
+
+
+
+
 
 # Priority Rules
 
