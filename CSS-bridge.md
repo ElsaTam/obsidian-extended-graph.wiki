@@ -58,7 +58,7 @@ In a similar way, each link can be targeted with the `data-source` and `data-tar
 
 See documentation about [attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors) for more info on how to use the selectors.
 
-You can also use the class `is-current` to style the style of the current node in the local graph:
+You can also use the `is-current` class to style the style of the current node in the local graph:
 ```css
 .graph-view.color-text.is-current {
     color: red;
