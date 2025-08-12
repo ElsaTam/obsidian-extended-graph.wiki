@@ -2,7 +2,7 @@
 
 The node selection feature allows you to select multiple nodes simultaneously and perform bulk operations on them, making it easier to organize and manipulate large groups of nodes in your graph.
 
-![node selection](https://github.com/user-attachments/assets/77c7152e-c71f-46ed-82bc-8907b8dcc37a)
+<img width="500" alt="node selection" src="https://github.com/user-attachments/assets/77c7152e-c71f-46ed-82bc-8907b8dcc37a"/>
 
 # Selection methods
 
