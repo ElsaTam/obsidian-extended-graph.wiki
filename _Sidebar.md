@@ -5,6 +5,7 @@
   - [[Tags]]
   - [[Properties]]
   - [[Links]]
+  - [[Filtering (others)]]
 - Display
   - [[Arrows]]
   - [[Focus]]
