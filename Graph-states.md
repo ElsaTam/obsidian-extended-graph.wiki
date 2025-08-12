@@ -59,4 +59,4 @@ The default state is protected and cannot be modified through regular saving or 
 
 ## When plugin is disabled
 
-When you disable the plugin, the graph view reverts to its original settings - the ones that were in place before the plugin was enabled. If you want to preserve your current graph settings for use without the plugin, use the "Save for normal state" button in the graph controls. These settings will then become your new baseline when using the graph view without the plugin.
+When you disable the plugin, the graph view reverts to its original settings - the ones that were in place before the plugin was enabled. If you want to preserve your current graph settings for use without the plugin, use the "Save for native state" button in the graph controls. These settings will then become your new baseline when using the graph view without the plugin.
