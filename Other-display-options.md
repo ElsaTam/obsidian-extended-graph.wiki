@@ -21,6 +21,17 @@ The color of a link is updated to match the node source (or one of them, is the 
 
 <img width="282" alt="color link based on source" src="https://github.com/user-attachments/assets/58e51139-70db-4cab-9213-8e5f814965fd" />
 
+# No line highlight
+
+Remove the effect highlighting links of the node being targeted by the cursor
+
+Default:
+<img height="200" src="https://github.com/user-attachments/assets/61577e13-6e28-498f-8837-0ac0b3adca7a"/>
+
+Enabled:
+<img height="200" src="https://github.com/user-attachments/assets/4e0504fd-94f2-4684-a315-23116edb9c87"/>
+
+
 # Spread arcs
 
 If you have arcs on your graph (for tags or properties), this option will distribute colored arcs around nodes circumferences to utilize available space more effectively. It is particularly useful for nodes with multiple tags or properties, ensuring all arcs remain visible and distinguishable.
@@ -38,6 +49,11 @@ In the below screenshots, the note `Ruth Shaw` has 3 times the tag `#cultist` an
 
 ![spread and weight arcs after filtering](https://github.com/user-attachments/assets/3a31c77b-6f95-4db6-98b7-0501d776f0e4)
 
+# Fade in new elements
+
+Tries to slowly fade in elements that are added by the plugin instead of showing them suddenly.
+
+![gif](https://github.com/user-attachments/assets/950bb909-1329-462f-a0d5-223dcb6688cc)
 
 # Animate dots on links
 
