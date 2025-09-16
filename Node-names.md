@@ -1,5 +1,8 @@
 The node name customization features allow you to control how file names are displayed in your graph, making it easier to focus on relevant information.
 
+> [!NOTE]
+> If you are only interested in modifying the display label and nothing more from this plugin, checkout the [Node Masquerade](https://github.com/ElsaTam/obsidian-node-masquerade) plugin. It is lighter and supports large vaults.
+
 # Always show when hovering neighbor node
 
 By default, when the graph is zoomed out enough to have the nodes names disappeared, hovering a node will only reveal its name. This settings extends this behavior to direct neighbors in order to see which node is connected to the targeted one, even from afar.
